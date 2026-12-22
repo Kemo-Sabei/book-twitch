@@ -1,12 +1,12 @@
 [
   {
     "type": "video",
-    "src": "https://github.io/Kemo-Sabei/book-twitch/animation.webm",
+    "src": "animation.webp",
     "duration": 10000
   },
   {
     "type": "image",
-    "src": "https://github.io/Kemo-Sabei/book-twitch/image.png",
+    "src": "image.png",
     "duration": 5000
   }
 ]
